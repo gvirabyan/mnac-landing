@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mnac</title>
+  <meta property="og:title" content="Mnac">
+  <meta property="og:description" content="Скачать Mnac для iPhone и Android">
+  <script>
+    (function () {
+      var IOS = 'https://apps.apple.com/app/id6785097936';
+      var GP  = 'https://play.google.com/store/apps/details?id=com.virabyan.mnac';
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      if (isIOS) location.replace(IOS);
+      else if (isAndroid) location.replace(GP);
+    })();
+  </script>
+  <style>
+    body{font-family:system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;
+         justify-content:center;min-height:100vh;margin:0;gap:16px;background:#fff;color:#111}
+    a{display:block;width:240px;padding:14px;text-align:center;border-radius:12px;
+      background:#111;color:#fff;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <h1>Mnac</h1>
+  <a href="https://apps.apple.com/app/id6785097936">App Store</a>
+  <a href="https://play.google.com/store/apps/details?id=com.virabyan.mnac">Google Play</a>
+</body>
+</html>
